@@ -1,0 +1,21 @@
+type = "agent"
+functions = ["all"]
+models = ["all"]
+
+[entrypoint]
+# Production command (Runs the module)
+prod = ".venv/bin/python3 -m src"
+# Dev command (Hot reload)
+dev = ".venv/bin/uvicorn src.main:app --reload --port 8000 --host 0.0.0.0 --loop asyncio"
+
+[env]
+# Public Variable
+MCP_SERVER_URL = "https://mcp-1st-birthday-gitrepo-inspector-mcp.hf.space/"
+
+# Secrets (Must be set in Blaxel Dashboard)
+DATABASE_URL = "${secrets.DATABASE_URL}"
+GOOGLE_API_KEY = "${secrets.GOOGLE_API_KEY}"
+SAMBANOVA_API_KEY = "${secrets.SAMBANOVA_API_KEY}"
+OPENAI_API_KEY = "${secrets.OPENAI_API_KEY}"
+NEBIUS_API_KEY = "${secrets.NEBIUS_API_KEY}"
+GITHUB_TOKEN = "${secrets.GITHUB_TOKEN}"

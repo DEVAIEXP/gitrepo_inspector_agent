@@ -1,0 +1,17 @@
+src/gitrepo_inspector_agent.egg-info/
+dist/
+/scripts/
+.vscode/
+venv
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+__tmp/*
+*.pyi
+.mypycache
+.ruff_cache
+node_modules
+backend/**/templates/
+README_TEMPLATE.md
+.env

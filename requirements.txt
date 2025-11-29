@@ -1,0 +1,9 @@
+opentelemetry-instrumentation-fastapi
+python-dotenv
+psycopg2-binary
+gradio_client==1.14.0
+requests
+langgraph
+langchain-core
+blaxel
+pydantic
